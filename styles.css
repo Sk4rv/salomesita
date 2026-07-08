@@ -1,0 +1,722 @@
+/* Fuente */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    margin:0;
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#080808,#171717,#262626);
+
+    font-family:'Poppins',sans-serif;
+
+    overflow-x:hidden;
+
+}
+
+    
+
+/* Caja principal */
+
+.pantalla{
+
+    width:450px;
+
+    max-width:90%;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:45px;
+
+    text-align:center;
+
+    color:white;
+
+    box-shadow:0 0 35px rgba(0,0,0,.4);
+
+    margin:auto;
+
+    margin-top:100px;
+
+}
+
+/* Título */
+
+h1{
+
+    font-size:2rem;
+
+    margin-bottom:18px;
+
+}
+
+/* Texto */
+
+p{
+
+    color:#d6d6d6;
+
+    margin-bottom:30px;
+
+    line-height:1.7;
+
+}
+
+/* Caja donde escribe */
+
+input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    outline:none;
+
+    margin-bottom:20px;
+
+    background:rgba(255,255,255,.15);
+
+    color:white;
+
+    font-size:16px;
+
+}
+
+input::placeholder{
+
+    color:#cfcfcf;
+
+}
+
+/* Botón */
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:white;
+
+    color:#111;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.03);
+
+    background:#ffe4ef;
+
+}
+
+/* Mensaje */
+
+#mensaje{
+
+    margin-top:20px;
+
+    color:#ffb7c5;
+
+}
+
+#contenido{
+    display:none;
+    min-height:100vh;
+    background:#111;
+    color:white;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+
+    display:flex;
+}
+    
+
+.bienvenida{
+
+    max-width:700px;
+    margin:auto;
+    animation: aparecer 1s ease;
+
+}
+
+.bienvenida h1{
+
+    font-size:55px;
+    margin-bottom:25px;
+
+}
+
+.subtitulo{
+
+    font-size:22px;
+    opacity:.8;
+    margin-bottom:35px;
+
+}
+
+.texto{
+
+    font-size:22px;
+    line-height:1.8;
+
+}
+
+#continuar{
+
+    margin-top:45px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+#continuar:hover{
+
+    transform:scale(1.08);
+
+}
+
+@keyframes aparecer{
+
+    from{
+
+        opacity:0;
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+.carta{
+
+    background:white;
+
+    color:#222;
+
+    border-radius:20px;
+
+    padding:45px;
+
+    max-width:850px;
+
+    margin:auto;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+
+    animation:aparecer .8s;
+
+}
+
+.carta h2{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    font-size:42px;
+
+}
+
+.carta p{
+
+    font-size:22px;
+
+    line-height:1.9;
+
+}
+
+.boton{
+
+    margin-top:40px;
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+}
+
+#cartaLarga{
+
+display:none;
+
+padding:60px;
+
+background:linear-gradient(135deg,#ffd9e8,#ffeef5);
+
+min-height:100vh;
+
+overflow-y:auto;
+
+}
+
+
+
+.carta-larga h1{
+
+text-align:center;
+
+font-size:48px;
+
+margin-bottom:45px;
+
+color:#ff4f8b;
+
+}
+
+.contenido-carta{
+
+font-size:22px;
+
+line-height:2.1;
+
+color:#333;
+
+white-space:pre-line;
+
+}
+
+#continuarFotos{
+
+margin-top:60px;
+
+padding:18px 45px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:15px;
+
+cursor:pointer;
+
+background:#ff6b9d;
+
+color:white;
+
+transition:.3s;
+
+}
+
+#continuarFotos:hover{
+
+transform:scale(1.05);
+
+background:#ff4f8b;
+
+}
+#fotos{
+
+    display:none;
+
+    min-height:100vh;
+
+    padding:60px 20px;
+
+    background:linear-gradient(135deg,#ffd9e8,#fff4f5);
+
+}
+
+
+.album{
+
+    max-width:800px;
+
+    margin:auto;
+
+    text-align:center;
+
+}
+
+
+.album h1{
+
+    color:#ff4f8b;
+
+    font-size:45px;
+
+    margin-bottom:50px;
+
+}
+
+
+.foto-card{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:25px;
+
+    margin-bottom:40px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+    animation:aparecerFoto 1.5s ease forwards;
+
+    opacity:0;
+
+}
+
+.foto-card:nth-child(2){
+
+    animation-delay:2s;
+
+}
+
+
+.foto-card:nth-child(3){
+
+    animation-delay:4s;
+
+}
+
+
+.foto-card:nth-child(4){
+
+    animation-delay:6s;
+
+}
+
+
+.foto-card:nth-child(5){
+
+    animation-delay:8s;
+
+}
+
+
+.foto-card:nth-child(6){
+
+    animation-delay:10s;
+
+}
+
+
+
+
+.foto-card img{
+
+    width:100%;
+
+    max-height:600px;
+
+    object-fit:contain;
+
+    border-radius:20px;
+
+}
+
+
+.foto-card p{
+
+    margin-top:25px;
+
+    color:#444;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+}
+
+@keyframes aparecerFoto{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+#irPompesa{
+
+    margin-top:40px;
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:white;
+
+    color:#111;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+#irPompesa:hover{
+
+    transform:scale(1.05);
+
+}
+
+#pompesa{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+    padding:40px;
+
+}
+
+#pompesa .bienvenida{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:45px;
+
+    box-shadow:0 0 35px rgba(0,0,0,.4);
+
+}
+
+#playlist{
+
+    display:none;
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#ffe6ef,#fff8fb);
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.playlist-box{
+
+    max-width:700px;
+
+    width:100%;
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:55px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.playlist-box h1{
+
+    color:#ff4f8b;
+
+    font-size:44px;
+
+    margin-bottom:30px;
+
+}
+
+.playlist-box p{
+
+    font-size:20px;
+
+    color:#555;
+
+    line-height:1.9;
+
+    margin-top:18px;
+
+}
+
+.spotify{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    background:#1DB954;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px 38px;
+
+    border-radius:40px;
+
+    font-size:22px;
+
+    transition:.3s;
+
+}
+
+.spotify:hover{
+
+    transform:scale(1.05);
+
+}
+
+#ultimaCarta{
+
+    margin-top:35px;
+
+}
+
+#despedida{
+
+    display:none;
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#fff7fb,#ffe7f0);
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:50px;
+
+}
+
+.despedida-box{
+
+    max-width:800px;
+
+    width:100%;
+
+    background:white;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.despedida-box h1{
+
+    color:#ff4f8b;
+
+    font-size:45px;
+
+}
+
+.despedida-box p{
+
+    color:#555;
+
+    font-size:21px;
+
+    line-height:1.9;
+
+    margin-top:22px;
+
+}
+
+.despedida-box h2{
+
+    margin-top:50px;
+
+    color:#ff4f8b;
+
+    font-size:36px;
+
+}
+
+.despedida-box h3{
+
+    margin-top:35px;
+
+    color:#666;
+
+    font-weight:400;
+
+}
